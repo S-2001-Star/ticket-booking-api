@@ -1,0 +1,15 @@
+# Virtual environment (each machine creates its own)
+.venv/
+
+# Python bytecode cache (auto-generated when code runs)
+__pycache__/
+*.pyc
+
+# Test and tool caches
+.pytest_cache/
+
+# Secrets and local settings
+.env
+
+# Editor settings
+.vscode/
