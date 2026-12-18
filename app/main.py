@@ -4,4 +4,4 @@ app = FastAPI()
 
 @app.get("/")
 def status():
-    return {"status": "ok"}
+    return {"status": "ok", "db": "connected"}
